@@ -26,15 +26,15 @@ This page documents the plans for future OpenPrinting CUPS feature releases. The
       <td></td>
       <td></td></tr>
   <tr><td>PPD API</td>
-      <td>deprecated</td>
+      <td>deprecated v1.4</td>
       <td><a href="https://github.com/OpenPrinting/cups/issues/102">REMOVE</a></td>
       <td></td></tr>
   <tr><td>Printer Drivers</td>
-      <td>deprecated</td>
+      <td>deprecated v2.0</td>
       <td><a href="https://github.com/OpenPrinting/cups/issues/103">REMOVE</a></td>
       <td></td></tr>
   <tr><td>Raw Queues</td>
-      <td>deprecated</td>
+      <td>deprecated v2.0</td>
       <td><a href="https://github.com/OpenPrinting/cups/issues/103">REMOVE</a></td>
       <td></td></tr>
   <tr><td>cups-config</td>
