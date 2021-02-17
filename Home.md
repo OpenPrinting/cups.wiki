@@ -13,19 +13,62 @@ This page documents the plans for future OpenPrinting CUPS feature releases. The
   <tr><th>Feature</th><th>v2.4</th><th>v3.0</th><th>vFUTURE</th></tr>
 </thead>
 <tbody>
-  <tr><td>Kerberos Authentication</td> <td>DEPRECATE</td>  <td>REMOVE</td>   <td></td></tr>
-  <tr><td>OAuth Authentication</td>    <td>ADD</td>        <td></td>         <td></td></tr>
-  <tr><td>PPD API</td>                 <td>deprecated</td> <td>REMOVE</td>   <td></td></tr>
-  <tr><td>Printer Drivers</td>         <td>deprecated</td> <td>REMOVE</td>   <td></td></tr>
-  <tr><td>Raw Queues</td>              <td>deprecated</td> <td>REMOVE</td>   <td></td></tr>
-  <tr><td>cups-config</td>             <td>DEPRECATE</td>  <td>REMOVE</td>   <td></td></tr>
-  <tr><td>pkg-config support</td>      <td>ADD</td>        <td></td>         <td></td></tr>
-  <tr><td>Local Server</td>            <td></td>           <td>ADD</td>      <td></td></tr>
-  <tr><td>Sharing Server</td>          <td></td>           <td>ADD</td>      <td></td></tr>
-  <tr><td>New Web Interface</td>       <td></td>           <td>ADD</td>      <td></td></tr>
-  <tr><td>OpenSSL support</td>         <td>consider</td>   <td>consider</td> <td>consider</td></tr>
-  <tr><td>GNU TLS support</td>         <td>consider</td>   <td>consider</td> <td>consider</td></tr>
-  <tr><td>X.509 for containers</td>    <td>consider</td>   <td>consider</td> <td>consider</td></tr>
+  <tr><td>AirPrint/Mopria Compatibility</td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/105">ADD</a></td>
+      <td></td>
+      <td></td></tr>
+  <tr><td>Kerberos Authentication</td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/98">DEPRECATE</a></td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/101">REMOVE</a></td>
+      <td></td></tr>
+  <tr><td>OAuth Authentication</td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/100">ADD</a></td>
+      <td></td>
+      <td></td></tr>
+  <tr><td>PPD API</td>
+      <td>deprecated</td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/102">REMOVE</a></td>
+      <td></td></tr>
+  <tr><td>Printer Drivers</td>
+      <td>deprecated</td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/103">REMOVE</a></td>
+      <td></td></tr>
+  <tr><td>Raw Queues</td>
+      <td>deprecated</td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/103">REMOVE</a></td>
+      <td></td></tr>
+  <tr><td>cups-config</td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/97">DEPRECATE</a></td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/107">REMOVE</a></td>
+      <td></td></tr>
+  <tr><td>pkg-config support</td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/97">ADD</a></td>
+      <td></td>
+      <td></td></tr>
+  <tr><td>Local Server</td>
+      <td></td>
+      <td>ADD</td>
+      <td></td></tr>
+  <tr><td>Sharing Server</td>
+      <td></td>
+      <td>ADD</td>
+      <td></td></tr>
+  <tr><td>New Web Interface</td>
+      <td></td>
+      <td>ADD</td>
+      <td></td></tr>
+  <tr><td>OpenSSL support</td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/104">consider</a></td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/104">consider</a></td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/104">consider</a></td></tr>
+  <tr><td>GNU TLS support</td>
+      <td>consider</td>
+      <td>consider</td>
+      <td>consider</td></tr>
+  <tr><td>X.509 for containers</td>
+      <td>consider</td>
+      <td>consider</td>
+      <td>consider</td></tr>
 </tbody>
 </table>
 
