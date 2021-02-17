@@ -29,3 +29,5 @@ cupsd Changes
 
 - Rewrite/update for use as the local (per-user) spooler
 - All IPP job processing
+- Maybe use PAPPL?
+
