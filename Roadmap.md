@@ -1,6 +1,3 @@
-CUPS Roadmap
-============
-
 This page documents the plans for future OpenPrinting CUPS feature releases. The following high level changes are currently under consideration:
 
 - [Removal of Deprecated Features](#removal-of-deprecated-features)
@@ -74,7 +71,7 @@ This page documents the plans for future OpenPrinting CUPS feature releases. The
 
 
 Removal of Deprecated Features/API
-----------------------------------
+==================================
 
 - `cups-config` script (replaced by pkg-config in 2.4.0)
 - Printer drivers and raw queues (replaced by Printer Applications)
@@ -83,14 +80,14 @@ Removal of Deprecated Features/API
 
 
 libcups Changes
----------------
+===============
 
 - Investigate using OpenSSL in addition to/instead of GNU TLS
 - Better support for X.509 certificates with snaps?
 
 
 cupsd Changes
--------------
+=============
 
 - Rewrite/update for use as the local (per-user) spooler
 - Update web interface to be in-process for the sharing spooler
