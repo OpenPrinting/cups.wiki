@@ -1,6 +1,3 @@
-CUPS Platforms
-==============
-
 The following platforms/operating systems are explicitly supported by the OpenPrinting developers:
 
 - ArchLinux and derivatives
