@@ -20,8 +20,8 @@ This page documents the plans for future OpenPrinting CUPS feature releases. The
       <td><a href="https://github.com/OpenPrinting/cups/issues/101">REMOVE</a></td>
       <td></td></tr>
   <tr><td>OAuth Authentication</td>
-      <td>client</td>
-      <td><a href="https://github.com/OpenPrinting/cups/issues/100">server</a></td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/100">client</a></td>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/246">server</a></td>
       <td></td>
       <td></td></tr>
   <tr><td>PPD API</td>
