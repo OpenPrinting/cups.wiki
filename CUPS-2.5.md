@@ -15,3 +15,5 @@ Proposed Schedule:
 - 2.5.2: March 2023
 - 2.5.3: May 2023
 - 2.5.4: July 2023
+- 2.5.5: September 2023
+
