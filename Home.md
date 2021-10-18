@@ -4,7 +4,7 @@ Welcome to the OpenPrinting CUPS developer wiki!  These pages provide a high-lev
 - [[Developing CUPS]] code
 - [[How to Be a Release Manager]]
 - [[Platforms]] we support (directly or indirectly)
-- [[Roadmap]] for upcoming changes
+- [[Roadmap]] for upcoming feature releases
   - [[CUPS 2.4]]
   - [[CUPS 2.5]]
   - [[CUPS 3.0]]
