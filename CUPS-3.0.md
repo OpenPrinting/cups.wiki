@@ -9,6 +9,8 @@ CUPS 3.0 will eliminate printer drivers and move to a new modular architecture:
 
 Release manager: Michael Sweet
 
+Branch: TBD
+
 Milestones: [3.0](https://github.com/OpenPrinting/cups/milestone/4)
 
 Proposed schedule:
