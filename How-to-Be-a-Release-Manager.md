@@ -1,13 +1,11 @@
 Release Managers are responsible for a specific feature release (see [[Developing CUPS]]).  Each of the currently planned feature releases has an assigned Release Manager, and any regular contributor to/developer for CUPS can volunteer to be a Release Manager.
 
-Time Commitment
----------------
+## Time Commitment
 
 Most feature releases are developed over one year and maintained for one year, so any potential Release Manager should plan on a two year time commitment.
 
 
-Responsibilities
-----------------
+## Responsibilities
 
 A Release Manager's responsibilities are:
 
@@ -20,16 +18,35 @@ A Release Manager's responsibilities are:
 A release manager's job is not to do all of the coding!
 
 
-Monitoring Github Actions
--------------------------
+## Monitoring Github Actions
 
 The [Github Actions](https://github.com/OpenPrinting/cups/actions) page shows the results of several CI tools and the CUPS test suites that are run for every pushed change.  These are also run for pull requests and can sometimes reveal platform-specific issues in code changes.
 
 
-Doing a Release
----------------
+## Prerequisites for doing a release
 
-> *Note:* Before doing a release, make sure that all of the Github Actions CI tasks are passing.
+* **all of the Github Actions CI tasks have to be passing**
+* update `makesrcdist` script if needed
+
+
+### Updating `makesrcdist` script
+
+If you are doing a new major or minor release, you need to update `printf` argument of `cupsversion` variable in `makesrcdist` script.
+
+For example for 2.4b1/2.4.x:
+
+```
+printf "2.04%02d" $cupsversionpatch
+```
+
+or for 3.0.0:
+
+```
+printf "3.00%02d" $cupsversionpatch
+```
+
+
+## Doing a Release
 
 To do a release you'll need a GPG key for your primary contact address and a Mac or Linux system with the GPG software installed on it. The CUPS source repository contains a script called `makesrcdist` that is responsible for creating the release tarball, signing it, and pushing a tag to Github for the release. For example, to release 2.4b1, run the following command:
 
