@@ -54,7 +54,7 @@ To do a release you'll need a GPG key for your primary contact address and a Mac
 scripts/makesrcdist 2.4b1
 ```
 
-The script checks first that the version number you are using matches the version numbers in the various documentation, autoconf, and header files, and then should report:
+The script checks first that the version number you are using matches the version numbers in the various documentation, autoconf (run ```autoconf -f``` after you make changes in configure.ac), and header files, and then should report:
 
 ```
 Creating tag for release...
