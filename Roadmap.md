@@ -65,15 +65,10 @@ This page documents the plans for future OpenPrinting CUPS feature releases. The
       <td>ADD</td>
       <td></td></tr>
   <tr><td>OpenSSL support</td>
-      <td><a href="https://github.com/OpenPrinting/cups/issues/104">consider</a></td>
-      <td><a href="https://github.com/OpenPrinting/cups/issues/104">consider</a></td>
-      <td><a href="https://github.com/OpenPrinting/cups/issues/104">consider</a></td>
-      <td><a href="https://github.com/OpenPrinting/cups/issues/104">consider</a></td></tr>
-  <tr><td>GNU TLS support</td>
-      <td>consider</td>
-      <td>consider</td>
-      <td>consider</td>
-      <td>consider</td></tr>
+      <td><a href="https://github.com/OpenPrinting/cups/issues/104">ADD</a></td>
+      <td></a></td>
+      <td></td>
+      <td></td></tr>
   <tr><td>X.509 for containers</td>
       <td>consider</td>
       <td>consider</td>
