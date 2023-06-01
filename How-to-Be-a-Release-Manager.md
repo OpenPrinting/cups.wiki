@@ -12,6 +12,7 @@ A Release Manager's responsibilities are:
 - Management of a feature release ("vM.N") milestone in Github
 - Coordination with/coaching of developers for bug fixes and features 
 - Coordination with other Release Managers for bug fixes
+- Coordination, announcements and merging fixes for security vulnerabilities
 - Monitoring of CI builds
 - Creation of release tarballs and announcements as needed
 
@@ -107,3 +108,25 @@ Enjoy!
 And when creating your first entry in `_posts` do not forget to add your author info to `_data/authors.yml` and a picture of you into `assets/images/` (link the image in `_data/authors.yml`). So people reading your release announcement know who you are.
 
 Finally, send an email to the `printing-architecture` mailing list announcing the release, again with the same text you used for the Git release description.
+
+## Handling security vulnerabilities
+
+In case reporting of security vulnerabilities is not available on the repository (it should be available under `New issue` at `Issues` tab), repository admin (admin of OpenPrinting group on GitHub - Till Kamppeter) or anyone with sufficient permissions in OpenPrinting Github has to enable `Security advisories` and `Private vulnerability reporting` at tab `Security` on the Github project repository.
+
+Once there is a security advisory reported, coordinate discussion among OpenPrinting CUPS security team members - whether it is a security issue and agree on the fix. The fix will be available in private CUPS Github repo - anyone who wants to clone it and work on the patch has to be added into list `Collaborators` on the page's right.
+
+If there is an agreement about the issue and the fix:
+* accept the advisory and request CVE number from GitHub via buttons on the advisory's page,
+* push the fix into a branch in the private repository,
+* agree with others in OpenPrinting CUPS group on the date when you send email to `distros@vs.openwall.org` and when the public date and time of the vulnerability will be - public disclosure has to be around 7-10 days after the email is to the mailing list.
+
+Once we agree on sending email date and public date+time, send email to `distros@vs.openwall.org` with the following structure:
+* subject has to begin with four characters '[vs]' to pass the mailing list spam filter,
+* subject has to contain the assigned CVE number and short vulnerability summary, f.e. - `EMBARGOED CVE-2023-32324 heap buffer overflow in cupsd`,
+* the body has to contain the data from the first advisory comment - severity, description, reproducer, PoC, impact and the proposed public disclosure date+time,
+* attach the patch fixing the issue.
+
+After public disclosure time passes:
+* publish the advisory via its GitHub page - there is `Publish advisory` button on the advisory's page,
+* merge the advisory into master branch and into any other supported branches, which are affected by vulnerability,
+* send almost the same email which you've sent to `distros@vs.openwall.org`, but send it to [oss-security@lists.openwall.com](mailto:oss-security@lists.openwall.com) without public date, but with link to the merged fix.
