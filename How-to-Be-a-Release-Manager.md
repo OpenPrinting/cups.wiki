@@ -104,6 +104,9 @@ CUPS v2.4b1 adds this cool thing and that cool thing along with a boatload of bu
 ...
 
 Enjoy!
+
+* <a href="https://github.com/OpenPrinting/cups/releases/tag/v2.b1" itemprop="sameAs" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-download" aria-hidden="true"></i>Download v2.4b1</a>
+
 ```
 And when creating your first entry in `_posts` do not forget to add your author info to `_data/authors.yml` and a picture of you into `assets/images/` (link the image in `_data/authors.yml`). So people reading your release announcement know who you are.
 
