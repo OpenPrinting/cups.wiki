@@ -116,7 +116,7 @@ Finally, send an email to the `printing-architecture` mailing list announcing th
 
 In case reporting of security vulnerabilities is not available on the repository (it should be available under `New issue` at `Issues` tab), repository admin (admin of OpenPrinting group on GitHub - Till Kamppeter) or anyone with sufficient permissions in OpenPrinting Github has to enable `Security advisories` and `Private vulnerability reporting` at tab `Security` on the Github project repository.
 
-Once there is a security advisory reported, coordinate discussion among OpenPrinting CUPS security team members - whether it is a security issue and agree on the fix. The fix will be available in private CUPS Github repo - anyone who wants to clone it and work on the patch has to be added into list `Collaborators` on the page's right.
+Once there is a security advisory reported, coordinate discussion among OpenPrinting CUPS security team members (don't forget to add OpenPrinting/security group as a collaborator) - whether it is a security issue and agree on the fix. The fix will be available in private CUPS Github repo - anyone who wants to clone it and work on the patch has to be added into list `Collaborators` on the page's right.
 
 If there is an agreement about the issue and the fix:
 * accept the advisory and request CVE number from GitHub via buttons on the advisory's page,
