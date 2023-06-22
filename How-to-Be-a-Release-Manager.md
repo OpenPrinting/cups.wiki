@@ -132,4 +132,5 @@ Once we agree on sending email date and public date+time, send email to `distros
 After public disclosure time passes:
 * publish the advisory via its GitHub page - there is `Publish advisory` button on the advisory's page,
 * merge the advisory into master branch and into any other supported branches, which are affected by vulnerability,
-* send almost the same email which you've sent to `distros@vs.openwall.org`, but send it to [oss-security@lists.openwall.com](mailto:oss-security@lists.openwall.com) without public date, but with link to the merged fix.
+* send almost the same email which you've sent to `distros@vs.openwall.org`, but send it to [oss-security@lists.openwall.com](mailto:oss-security@lists.openwall.com) without public date, but with link to the merged fix,
+* (optional) release a new version with the fix if the project is in state which can be shipped.
