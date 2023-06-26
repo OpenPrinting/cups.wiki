@@ -125,12 +125,12 @@ If there is an agreement about the issue and the fix:
 
 Once we agree on sending email date and public date+time, send email to `distros@vs.openwall.org` with the following structure:
 * subject has to begin with four characters '[vs]' to pass the mailing list spam filter,
-* subject has to contain the assigned CVE number and short vulnerability summary, f.e. - `EMBARGOED CVE-2023-32324 heap buffer overflow in cupsd`,
+* subject has to contain the assigned CVE number, project name and short vulnerability summary, f.e. - `EMBARGOED CVE-2023-32324 cups: heap buffer overflow in cupsd`,
 * the body has to contain the data from the first advisory comment - severity, description, reproducer, PoC, impact and the proposed public disclosure date+time,
 * attach the patch fixing the issue.
 
 After public disclosure time passes:
 * publish the advisory via its GitHub page - there is `Publish advisory` button on the advisory's page,
-* merge the advisory into master branch and into any other supported branches, which are affected by vulnerability,
-* send almost the same email which you've sent to `distros@vs.openwall.org`, but send it to [oss-security@lists.openwall.com](mailto:oss-security@lists.openwall.com) without public date, but with link to the merged fix,
+* merge the advisory into master branch and into any other supported branches, which are affected by vulnerability - mention the CVE number in the commits,
+* send almost the same email which you've sent to `distros@vs.openwall.org`, but send it to [oss-security@lists.openwall.com](mailto:oss-security@lists.openwall.com) without public date, without [vs] in the subject and without any mention of embargo, but with link to the merged fix,
 * (optional) release a new version with the fix if the project is in state which can be shipped.
