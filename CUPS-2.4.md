@@ -4,7 +4,7 @@ CUPS 2.4 adds official AirPrintTM/Mopria printer sharing, pkg-config, OAuth in t
 
 Release manager: Zdenek Dohnal
 
-Branch: [master](https://github.com/OpenPrinting/cups)
+Branch: [2.4.x](https://github.com/OpenPrinting/cups/tree/2.4.x)
 
 Milestones: [2.4](https://github.com/OpenPrinting/cups/milestone/3), [2.4.x](https://github.com/OpenPrinting/cups/milestone/5)
 
