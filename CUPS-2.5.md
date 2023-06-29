@@ -4,7 +4,7 @@ CUPS 2.5 adds OAuth support in cupsd, a default OAuth callback for desktop appli
 
 Release manager: Till Kamppeter
 
-Branch: TBD
+Branch: [master](https://github.com/OpenPrinting/cups)
 
 Milestones: [2.5](https://github.com/OpenPrinting/cups/milestone/6)
 
