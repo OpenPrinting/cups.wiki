@@ -130,7 +130,8 @@ Once we agree on sending email date and public date+time, send email to `distros
 * attach the patch fixing the issue.
 
 After public disclosure time passes:
-* publish the advisory via its GitHub page - there is `Publish advisory` button on the advisory's page,
+* create a PR in temporary private fork, which will point into public OpenPrinting CUPS master branch and other affected branches,
 * merge the advisory into master branch and into any other supported branches, which are affected by vulnerability - mention the CVE number in the commits,
+* publish the advisory via its GitHub page - there is `Publish advisory` button on the advisory's page,
 * send almost the same email which you've sent to `distros@vs.openwall.org`, but send it to [oss-security@lists.openwall.com](mailto:oss-security@lists.openwall.com) without public date, without [vs] in the subject and without any mention of embargo, but with link to the merged fix,
 * (optional) release a new version with the fix if the project is in state which can be shipped.
