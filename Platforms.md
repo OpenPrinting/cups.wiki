@@ -9,7 +9,7 @@ The following platforms/operating systems are explicitly supported by the OpenPr
 The following platforms/operating systems use CUPS and are generally supported, with bug fixes and testing being done by their developers:
 
 - ChromeOS
-- macOS
+- macOS (10.14 or later for tools and libcups)
 - FreeBSD and derivatives
 - NetBSD and derivatives
 - OpenBSD and derivatives
