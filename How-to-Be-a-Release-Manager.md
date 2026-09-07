@@ -121,17 +121,17 @@ Once there is a security advisory reported, coordinate discussion among OpenPrin
 If there is an agreement about the issue and the fix:
 * accept the advisory and request CVE number from GitHub via buttons on the advisory's page,
 * push the fix into a branch in the private repository,
-* agree with others in OpenPrinting CUPS group on the date when you send email to `distros@vs.openwall.org` and when the public date and time of the vulnerability will be - public disclosure has to be around 7-10 days after the email is to the mailing list.
+* if the CVSS score is 7 or higher or key stakeholders request it - work under embargo:
+  * agree with others in OpenPrinting CUPS group on the date when you send email to `distros@vs.openwall.org` and when the public date and time of the vulnerability will be - public disclosure has to be around 7-10 days after the email is to the mailing list.
+  * Once we agree on sending email date and public date+time, send email to `distros@vs.openwall.org` with the following structure:
+    * subject has to begin with four characters '[vs]' to pass the mailing list spam filter,
+    * subject has to contain the assigned CVE number, project name and short vulnerability summary, f.e. - `EMBARGOED CVE-2023-32324 cups: heap buffer overflow in cupsd`,
+    * the body has to contain the data from the first advisory comment - severity, description, reproducer, PoC, impact, CVSS score, nick of the reporter and the proposed public disclosure date+time,
+    * attach the patch fixing the issue.
 
-Once we agree on sending email date and public date+time, send email to `distros@vs.openwall.org` with the following structure:
-* subject has to begin with four characters '[vs]' to pass the mailing list spam filter,
-* subject has to contain the assigned CVE number, project name and short vulnerability summary, f.e. - `EMBARGOED CVE-2023-32324 cups: heap buffer overflow in cupsd`,
-* the body has to contain the data from the first advisory comment - severity, description, reproducer, PoC, impact, CVSS score, nick of the reporter and the proposed public disclosure date+time,
-* attach the patch fixing the issue.
-
-After public disclosure time passes:
-* create a PR in temporary private fork, which will point into public OpenPrinting CUPS master branch and other affected branches,
-* merge the advisory into master branch and into any other supported branches, which are affected by vulnerability - mention the CVE number in the commits,
-* publish the advisory via its GitHub page - there is `Publish advisory` button on the advisory's page,
-* send almost the same email which you've sent to `distros@vs.openwall.org`, but send it to [oss-security@lists.openwall.com](mailto:oss-security@lists.openwall.com) without public date, without [vs] in the subject and without any mention of embargo, but with link to the merged fix and the link to security advisory,
-* (optional) release a new version with the fix if the project is in state which can be shipped.
+* after public disclosure time passes or vulnerability CVSS score is lower than 7:
+  * (optional) create a PR in temporary private fork, which will point into public OpenPrinting CUPS master branch and other affected branches,
+  * merge the advisory into master branch and into any other supported branches, which are affected by vulnerability - mention the CVE number in the commits,
+  * publish the advisory via its GitHub page - there is `Publish advisory` button on the advisory's page,
+  * send almost the same email which you've sent to `distros@vs.openwall.org`, but send it to [oss-security@lists.openwall.com](mailto:oss-security@lists.openwall.com) without public date, without [vs] in the subject and without any mention of embargo, but with link to the merged fix and the link to security advisory,
+  * (optional) release a new version with the fix if the project is in state which can be shipped.
