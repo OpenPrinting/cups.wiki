@@ -87,7 +87,7 @@ CUPS v2.4b1 adds this cool thing and that cool thing along with a boatload of bu
 Enjoy!
 ```
 
-Once you have saved these changes, create a post on the [OpenPrinting organization site](https://github.com/OpenPrinting/openprinting.github.io) in the `_posts` directory. For example, if v2.4b1 is released on October 22, 2021 you will create a file named `2021-10-22-cups-2.4b1.md` containing the following:
+Once you have saved these changes, create a post on the [OpenPrinting organization site](https://github.com/OpenPrinting/openprinting.github.io) in the `contents/post` directory. For example, if v2.4b1 is released, you will create a file named `cups-2.4b1.md` containing the following:
 
 ```
 ---
@@ -108,7 +108,7 @@ Enjoy!
 * <a href="https://github.com/OpenPrinting/cups/releases/tag/v2.b1" itemprop="sameAs" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-download" aria-hidden="true"></i>Download v2.4b1</a>
 
 ```
-And when creating your first entry in `_posts` do not forget to add your author info to `_data/authors.yml` and a picture of you into `assets/images/` (link the image in `_data/authors.yml`). So people reading your release announcement know who you are.
+And when creating your first entry in `contents/post` do not forget to add your author info to `data/authors.ts` and a picture of you into `` (link the image in `data/authors.ts` and upload the image into directory `public/authors`). So people reading your release announcement know who you are.
 
 Finally, send an email to the `printing-architecture` mailing list announcing the release, again with the same text you used for the Git release description.
 
